@@ -1,3 +1,45 @@
 @media screen and (max-width:1024px){
-    video{width:100%;}
+    video{width:100% !important;
+    height: 100% !important;}
+    .act {
+    left: 0;
+    right: 0;
+    text-align: center;
+    margin: auto;
 }
+}
+
+@media screen and (max-width: 768px) {
+    .pipe {
+        grid-template-columns: 100%;
+        gap: 30px;
+    }
+        .load .navbar-nav .dropdown-menu {
+    position: absolute !important;
+}
+a.real.active::after, a.real:hover::after {
+    position: absolute;
+    content: "";
+    left: 35px;
+    right: 0;
+    background-color: var(--orange-color);
+    width: 22px;
+    height: 4px;
+    top: 32px;
+    margin:inherit !important;
+}
+    
+}
+@media screen and (max-width: 576px) {
+    a.real.active::after, a.real:hover::after {
+    position: absolute;
+    content: "";
+    left: 54px;
+    right: 0;
+    background-color: var(--orange-color);
+    width: 22px;
+    height: 4px;
+    top: 32px;
+}
+}
+   
